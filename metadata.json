@@ -1,0 +1,6 @@
+{
+  "name": "Senior Citizen Helper Guide",
+  "description": "An AI-powered companion for senior citizens featuring Gemini conversational assistance, Indian government scheme recommendations, plain-language text simplification, health education, voice interaction, multilingual support (English, Kannada, Hindi), and live intent recognition.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
